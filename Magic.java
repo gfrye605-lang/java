@@ -1,4 +1,4 @@
-package javafiles;
+package javfiles;
 
 public class Magic {
 	public static void main(String[] args) {
